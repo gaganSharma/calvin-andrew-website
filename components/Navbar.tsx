@@ -33,6 +33,9 @@ const Navbar: React.FC = () => {
         isScrolled ? 'bg-royal-navy/95 backdrop-blur-md shadow-lg' : 'bg-transparent'
       }`}
     >
+      <div className='static bg-red-500 text-white text-center py-1'>
+          <p>This is a preview build — not final. Just for design and layout review. </p>
+        </div>
       <div className="max-w-container mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-3 group">
